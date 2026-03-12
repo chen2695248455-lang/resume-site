@@ -1,12 +1,11 @@
 const resolveLocalProxyBase = () => {
-  const protocol = window.location.protocol === "https:" ? "https:" : "http:";
-  const hostname = window.location.hostname || "127.0.0.1";
+  const { hostname } = window.location;
 
-  if (window.location.port === "3000") {
-    return window.location.origin;
+  if (hostname === "localhost" || hostname === "127.0.0.1") {
+    return "http://127.0.0.1:3000";
   }
 
-  return `${protocol}//${hostname}:3000`;
+  return "";
 };
 
 const LOCAL_PROXY_BASE = resolveLocalProxyBase();
