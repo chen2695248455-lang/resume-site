@@ -1,0 +1,30 @@
+[
+  {
+    "id": "learning-route",
+    "title": "AI 学习路线专题",
+    "content": "这个主题主要面向 AI 新手，重点是帮助用户建立更清晰的学习顺序：先理解 AI 的基本能力和边界，再选少量高频工具实践，最后进入真实场景，比如信息整理、写作辅助、内容拆解和工作流尝试。",
+    "source": "knowledge/topics.json#learning-route",
+    "tags": ["AI学习", "学习路线", "新手", "入门", "路径"]
+  },
+  {
+    "id": "workflow",
+    "title": "AI 提效场景拆解",
+    "content": "这个主题关注 AI 在写作、整理、表达和执行中的高频用法，重点不是单次生成，而是把 AI 接进真实流程，提升效率和输出质量。",
+    "source": "knowledge/topics.json#workflow",
+    "tags": ["AI提效", "工作流", "写作", "整理", "表达"]
+  },
+  {
+    "id": "monetization",
+    "title": "AI 变现方向观察",
+    "content": "这个主题围绕个人 IP、内容服务、轻咨询、互动页面和展示型网站等方向，探索 AI 如何与现实的服务和商业路径结合。",
+    "source": "knowledge/topics.json#monetization",
+    "tags": ["AI变现", "个人IP", "内容服务", "轻咨询", "合作"]
+  },
+  {
+    "id": "chat-page",
+    "title": "AI Chat 页面说明",
+    "content": "AI Chat 页面不是普通文章页，而是后续 AI 分身与知识库问答的产品入口。当前页面用于本地联调聊天流程、检索流程、知识来源展示和状态反馈。",
+    "source": "knowledge/topics.json#chat-page",
+    "tags": ["AI Chat", "知识库问答", "产品页", "联调", "聊天流程"]
+  }
+]

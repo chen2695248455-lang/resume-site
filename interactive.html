@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>互动实验室 | 浅风Vex</title>
+    <meta
+      name="description"
+      content="浅风Vex 的互动实验室页面，包含粒子动画、鼠标光效和 AI 主题互动卡片。"
+    />
+    <link rel="stylesheet" href="./assets/css/base.css" />
+    <link rel="stylesheet" href="./assets/css/pages.css" />
+    <link rel="stylesheet" href="./assets/css/interactive.css" />
+  </head>
+  <body data-page="interactive" class="page page-interactive">
+    <canvas class="interactive-canvas" id="particle-canvas" aria-hidden="true"></canvas>
+    <div class="interactive-spotlight" data-spotlight aria-hidden="true"></div>
+
+    <header class="site-header">
+      <div class="container nav-shell">
+        <a class="brand" href="./index.html">
+          <span class="brand-mark"></span>
+          <span>浅风Vex</span>
+        </a>
+        <button
+          class="menu-toggle"
+          type="button"
+          aria-expanded="false"
+          aria-controls="site-menu"
+          data-menu-toggle
+        >
+          菜单
+        </button>
+        <nav class="site-menu" id="site-menu" data-site-menu>
+          <a class="nav-link" data-nav="home" href="./index.html">首页</a>
+          <a class="nav-link" data-nav="main" href="./main.html">主站</a>
+          <a class="nav-link" data-nav="resume" href="./resume.html">简历</a>
+          <a class="nav-link" data-nav="experience" href="./experience.html">经历</a>
+          <a class="nav-link" data-nav="skills" href="./skills.html">技能</a>
+          <a class="nav-link" data-nav="projects" href="./projects.html">成果</a>
+          <a class="nav-link" data-nav="interactive" href="./interactive.html">实验室</a>
+          <a class="nav-link" data-nav="chat" href="./chat.html">AI Chat</a>
+        </nav>
+        <a class="button primary nav-button" href="./contact.html">联系我</a>
+      </div>
+    </header>
+
+    <main class="page-main">
+      <section class="section">
+        <div class="container hero-grid">
+          <div class="hero-copy" data-reveal>
+            <p class="hero-kicker">Launch Lab</p>
+            <h1 class="page-title">实验室入口</h1>
+            <p class="lead">
+              这一页现在只保留一个清晰入口，用来进入你本地接入的实验室模板。主站结构不变，实验内容统一从独立页面打开。
+            </p>
+            <div class="hero-actions" style="margin-top: 26px">
+              <a class="button primary" href="./generated-page.html">进入实验室</a>
+              <a class="button secondary" href="./projects.html">返回成果页</a>
+            </div>
+          </div>
+          <div class="panel" data-reveal>
+            <p class="eyebrow">Lab Route</p>
+            <h3 style="margin-top: 0">当前实验模板已接入项目目录</h3>
+            <p class="muted">
+              点击右侧入口后，会直接打开你提供的 <code>generated-page.html</code>。这一层继续保留当前网站的黑绿科技风，只做实验室分流。
+            </p>
+            <ul class="bullet-list">
+              <li>入口页保留统一导航与品牌风格</li>
+              <li>实验模板独立访问，不影响主站内容结构</li>
+              <li>后续你替换模板时，只需要更新目标页面文件</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-shell">
+        <div>
+          <strong>浅风Vex</strong>
+          <p class="footer-note">持续研究 AI，持续输出方法，持续探索落地。</p>
+        </div>
+        <div class="footer-links">
+          <a href="./main.html">主站</a>
+          <a href="./projects.html">成果</a>
+          <a href="./chat.html">AI Chat</a>
+          <a href="./contact.html">联系</a>
+          <span data-footer-year></span>
+        </div>
+      </div>
+    </footer>
+
+    <script src="./assets/js/site.js"></script>
+    <script src="./assets/js/interactive.js"></script>
+  </body>
+</html>

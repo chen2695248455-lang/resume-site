@@ -1,0 +1,30 @@
+[
+  {
+    "id": "identity",
+    "title": "浅风Vex 个人定位",
+    "content": "浅风Vex 是一名 AI 效率实践者、AI 变现探索者和 AI 自媒体博主。网站主要展示他对 AI 学习、AI 使用、AI 提效、AI 变现和 AI 落地的理解与持续输出。",
+    "source": "knowledge/profile.json#identity",
+    "tags": ["个人介绍", "定位", "AI博主", "AI效率", "AI变现"]
+  },
+  {
+    "id": "experience",
+    "title": "浅风Vex 的当前阶段",
+    "content": "当前主要在洛阳持续研究 AI，聚焦 AI 学习方法、工具使用、效率提升和内容输出，同时也在探索 AI 产品页面、互动展示和更现实的变现方向。",
+    "source": "knowledge/profile.json#experience",
+    "tags": ["经历", "洛阳", "研究AI", "内容输出", "阶段"]
+  },
+  {
+    "id": "skills",
+    "title": "浅风Vex 的技能结构",
+    "content": "能力重点在 AI 使用与提效、AI 内容表达、AI 工作流思维、网站表达与页面内容结构，以及持续学习和快速跟进新工具的能力。",
+    "source": "knowledge/profile.json#skills",
+    "tags": ["技能", "AI使用", "工作流", "内容表达", "网站表达"]
+  },
+  {
+    "id": "projects",
+    "title": "浅风Vex 的成果方向",
+    "content": "当前成果以 AI 学习路线专题、AI 提效场景拆解、AI 变现方向观察等内容型成果为主，后续会补充真实案例、演示页面和工具作品。",
+    "source": "knowledge/profile.json#projects",
+    "tags": ["成果", "项目", "AI学习", "AI提效", "AI变现"]
+  }
+]

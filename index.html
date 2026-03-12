@@ -1,0 +1,209 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>浅风Vex | AI效率实践者 · AI变现探索者 · AI自媒体博主</title>
+    <meta
+      name="description"
+      content="浅风Vex 的 AI 启动式首页，展示 AI 学习、AI 提效、AI 变现与 AI 落地方向。"
+    />
+    <link rel="stylesheet" href="./assets/css/base.css" />
+    <link rel="stylesheet" href="./assets/css/pages.css" />
+  </head>
+  <body data-page="home" class="page page-home">
+    <canvas class="home-particle-canvas" id="home-particle-canvas" aria-hidden="true"></canvas>
+    <div class="home-pointer-glow" aria-hidden="true"></div>
+    <header class="site-header">
+      <div class="container nav-shell">
+        <a class="brand" href="./index.html">
+          <span class="brand-mark"></span>
+          <span>浅风Vex</span>
+        </a>
+        <button
+          class="menu-toggle"
+          type="button"
+          aria-expanded="false"
+          aria-controls="site-menu"
+          data-menu-toggle
+        >
+          菜单
+        </button>
+        <nav class="site-menu" id="site-menu" data-site-menu>
+          <a class="nav-link" data-nav="home" href="./index.html">首页</a>
+          <a class="nav-link" data-nav="main" href="./main.html">主站</a>
+          <a class="nav-link" data-nav="resume" href="./resume.html">简历</a>
+          <a class="nav-link" data-nav="experience" href="./experience.html">经历</a>
+          <a class="nav-link" data-nav="skills" href="./skills.html">技能</a>
+          <a class="nav-link" data-nav="projects" href="./projects.html">成果</a>
+          <a class="nav-link" data-nav="interactive" href="./interactive.html">实验室</a>
+          <a class="nav-link" data-nav="chat" href="./chat.html">AI Chat</a>
+        </nav>
+        <a class="button primary nav-button" href="./contact.html">联系我</a>
+      </div>
+    </header>
+
+    <main class="page-main">
+      <section class="section">
+        <div class="container home-command-grid">
+          <div class="landing-copy" data-reveal>
+            <p class="system-pill home-load-item">System Online</p>
+            <p class="eyebrow home-load-item">AI效率实践者 · AI变现探索者 · AI自媒体博主</p>
+            <h1 class="display-title home-load-item">
+              把 AI 用到
+              <span>效率提升、内容输出与变现落地。</span>
+            </h1>
+            <p class="lead lead-home home-load-item">
+              我研究 AI 怎么学、怎么用、怎么提效、怎么变现，并把这些经验讲给更多人听。这个首页不做普通个人站，而是直接把你带进一个更像
+              <strong>AI 系统启动页</strong> 的入口体验。
+            </p>
+            <div class="status-list home-load-item" style="margin: 26px 0 30px">
+              <span class="status-pill">Base 洛阳</span>
+              <span class="status-pill">可接项目</span>
+              <span class="status-pill">开放机会</span>
+              <span class="status-pill">持续输出 AI 内容</span>
+            </div>
+            <div class="hero-actions home-load-item">
+              <a class="button primary home-float-button" href="./main.html">进入主站</a>
+              <a class="button secondary home-float-button" href="./projects.html">查看成果</a>
+              <a class="button ghost home-float-button" href="./chat.html">问问我的 AI 分身</a>
+            </div>
+            <div class="launch-metrics home-load-item">
+              <div class="launch-metric">
+                <span>核心方向</span>
+                <strong>学 AI / 用 AI</strong>
+              </div>
+              <div class="launch-metric">
+                <span>持续关注</span>
+                <strong>提效 / 变现</strong>
+              </div>
+              <div class="launch-metric">
+                <span>当前状态</span>
+                <strong>开放合作</strong>
+              </div>
+            </div>
+          </div>
+
+          <div class="landing-stage home-stage-shell" data-reveal data-home-stage>
+            <div class="stage-hud" aria-hidden="true">
+              <span class="hud-layer hud-layer-a"></span>
+              <span class="hud-layer hud-layer-b"></span>
+              <span class="hud-scan"></span>
+              <span class="hud-sweep"></span>
+              <span class="hud-reticle reticle-a"></span>
+              <span class="hud-reticle reticle-b"></span>
+              <span class="hud-marker marker-a"></span>
+              <span class="hud-marker marker-b"></span>
+              <span class="hud-marker marker-c"></span>
+            </div>
+            <div class="orbital-shell">
+              <canvas class="core-canvas" id="core-canvas" aria-hidden="true"></canvas>
+              <span class="orb-layer layer-a"></span>
+              <span class="orb-layer layer-b"></span>
+              <span class="orb-layer layer-c"></span>
+              <span class="orb-frame frame-a"></span>
+              <span class="orb-frame frame-b"></span>
+              <span class="orb-plane plane-a"></span>
+              <span class="orb-plane plane-b"></span>
+              <span class="orb-plane plane-c"></span>
+              <span class="orb-axis axis-a"></span>
+              <span class="orb-axis axis-b"></span>
+              <span class="orb-axis axis-c"></span>
+              <span class="orb-grid-sphere"></span>
+              <span class="orb-arc arc-a"></span>
+              <span class="orb-arc arc-b"></span>
+              <span class="orb-arc arc-c"></span>
+              <span class="orb-glow"></span>
+              <span class="orb-wave wave-a"></span>
+              <span class="orb-wave wave-b"></span>
+              <span class="orb-pulse pulse-a"></span>
+              <span class="orb-pulse pulse-b"></span>
+              <span class="core-sphere"></span>
+              <span class="orb-node node-a"></span>
+              <span class="orb-node node-b"></span>
+              <span class="orb-node node-c"></span>
+              <span class="orb-node node-d"></span>
+            </div>
+            <article class="stage-panel stage-panel-top">
+              <strong>AI CORE</strong>
+              <p>学习、提效、变现三条信号已同步加载。</p>
+            </article>
+            <article class="stage-panel stage-panel-left">
+              <strong>SIGNAL</strong>
+              <p>内容输出 / 方法整理 / 页面表达</p>
+            </article>
+            <article class="stage-panel stage-panel-bottom">
+              <strong>STATUS</strong>
+              <p>入口页负责第一印象，主站负责完整了解，AI Chat 负责快速问答。</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container signal-band">
+          <article class="signal-card-strong" data-reveal>
+            <h3>AI 学习路线</h3>
+            <p>把零散的工具、概念和方法整理成更适合新手理解的学习路径。</p>
+          </article>
+          <article class="signal-card-strong" data-reveal>
+            <h3>AI 提效工作流</h3>
+            <p>围绕写作、整理、表达和执行，拆出更高频、更可落地的 AI 用法。</p>
+          </article>
+          <article class="signal-card-strong" data-reveal>
+            <h3>AI 变现方向</h3>
+            <p>关注个人 IP、内容服务、轻产品和现实执行路径，而不是空泛想象。</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container cta-strip">
+          <div class="accent-panel" data-reveal>
+            <p class="eyebrow">Continue</p>
+            <h2 class="section-title">首页像启动页，主站像完整控制台</h2>
+            <p class="section-intro">
+              如果你想系统了解我的定位、经历、技能和合作方式，直接进入主站。如果你只想快速提问，就直接去 AI Chat。
+            </p>
+            <div class="hero-actions" style="margin-top: 24px">
+              <a class="button primary" href="./main.html">进入主站</a>
+              <a class="button secondary" href="./chat.html">进入 AI Chat</a>
+            </div>
+          </div>
+          <div class="panel portrait-card" data-reveal>
+            <div class="portrait-display">
+              <img
+                src="./assets/images/placeholders/noxious-profile.svg"
+                alt="基于你提供的海报图重构的首页人物视觉卡片"
+              />
+              <div class="portrait-meta">
+                <span>首页人物卡片</span>
+                <small>当前已按你发来的海报图风格接入首页图片位。后续如果你提供原图文件，可以继续替换成原始图片。</small>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-shell">
+        <div>
+          <strong>浅风Vex</strong>
+          <p class="footer-note">持续研究 AI，持续输出方法，持续探索落地。</p>
+        </div>
+        <div class="footer-links">
+          <a href="./main.html">主站</a>
+          <a href="./projects.html">成果</a>
+          <a href="./interactive.html">实验室</a>
+          <a href="./chat.html">AI Chat</a>
+          <a href="./contact.html">联系</a>
+          <span data-footer-year></span>
+        </div>
+      </div>
+    </footer>
+
+    <script src="./assets/js/site.js"></script>
+    <script src="./assets/js/home.js"></script>
+  </body>
+</html>

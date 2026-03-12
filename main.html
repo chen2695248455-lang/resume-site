@@ -1,0 +1,234 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>主站概览 | 浅风Vex</title>
+    <meta
+      name="description"
+      content="浅风Vex 的主站概览页，系统整理个人定位、成长路径、技能结构、内容成果和合作方式。"
+    />
+    <link rel="stylesheet" href="./assets/css/base.css" />
+    <link rel="stylesheet" href="./assets/css/pages.css" />
+  </head>
+  <body data-page="main" class="page page-main-site">
+    <canvas class="main-particle-canvas" id="main-particle-canvas" aria-hidden="true"></canvas>
+    <div class="main-pointer-glow" aria-hidden="true"></div>
+    <header class="site-header">
+      <div class="container nav-shell">
+        <a class="brand" href="./index.html">
+          <span class="brand-mark"></span>
+          <span>浅风Vex</span>
+        </a>
+        <button
+          class="menu-toggle"
+          type="button"
+          aria-expanded="false"
+          aria-controls="site-menu"
+          data-menu-toggle
+        >
+          菜单
+        </button>
+        <nav class="site-menu" id="site-menu" data-site-menu>
+          <a class="nav-link" data-nav="home" href="./index.html">首页</a>
+          <a class="nav-link" data-nav="main" href="./main.html">主站</a>
+          <a class="nav-link" data-nav="resume" href="./resume.html">简历</a>
+          <a class="nav-link" data-nav="experience" href="./experience.html">经历</a>
+          <a class="nav-link" data-nav="skills" href="./skills.html">技能</a>
+          <a class="nav-link" data-nav="projects" href="./projects.html">成果</a>
+          <a class="nav-link" data-nav="interactive" href="./interactive.html">实验室</a>
+          <a class="nav-link" data-nav="chat" href="./chat.html">AI Chat</a>
+        </nav>
+        <a class="button primary nav-button" href="./contact.html">联系我</a>
+      </div>
+    </header>
+
+    <main class="page-main">
+      <section class="section">
+        <div class="container main-command-grid">
+          <div class="main-copy" data-reveal>
+            <p class="system-pill main-load-item">Main Station</p>
+            <p class="eyebrow main-load-item">Overview · Portfolio · Direction</p>
+            <h1 class="page-title main-load-item">
+              这是浅风Vex的
+              <span>个人主站。</span>
+            </h1>
+            <p class="lead lead-main main-load-item">
+              这里整理了我的个人定位、成长路径、技能结构、内容成果和合作方式。版式会更接近一个
+              <strong>高级科技展示站</strong>，而不是普通简历页。
+            </p>
+            <div class="hero-stats main-load-item">
+              <div class="hero-stat">
+                <span>年龄 / 地点</span>
+                <strong>21 · 洛阳</strong>
+              </div>
+              <div class="hero-stat">
+                <span>当前状态</span>
+                <strong>开放机会</strong>
+              </div>
+              <div class="hero-stat">
+                <span>关注方向</span>
+                <strong>AI 提效 / 变现</strong>
+              </div>
+            </div>
+            <div class="hero-actions main-load-item" style="margin-top: 28px">
+              <a class="button primary main-float-button" href="./projects.html">查看成果</a>
+              <a class="button secondary main-float-button" href="./chat.html">进入 AI Chat</a>
+            </div>
+          </div>
+
+          <div class="main-display" data-reveal data-main-display>
+            <div class="display-shell">
+              <span class="display-ring ring-a"></span>
+              <span class="display-ring ring-b"></span>
+              <span class="display-ring ring-c"></span>
+              <span class="core-sphere"></span>
+              <span class="display-node node-a"></span>
+              <span class="display-node node-b"></span>
+              <span class="display-node node-c"></span>
+              <span class="display-node node-d"></span>
+            </div>
+            <article class="display-card card-top">
+              <strong>身份</strong>
+              <p>AI效率实践者 / AI变现探索者 / AI自媒体博主</p>
+            </article>
+            <article class="display-card card-left">
+              <strong>方向</strong>
+              <p>AI 学习、AI 提效、AI 变现、AI 页面表达</p>
+            </article>
+            <article class="display-card card-bottom">
+              <div class="display-card-grid">
+                <div class="mini-panel">
+                  <strong>内容</strong>
+                  <p class="muted">持续研究工具、方法和场景，再输出给需要的人。</p>
+                </div>
+                <div class="mini-panel">
+                  <strong>目标</strong>
+                  <p class="muted">把 AI 从“会用”推进到“能解决问题、能产生结果”。</p>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+
+        <div class="container partner-ribbon main-load-item" data-reveal>
+          <div class="ribbon-track">
+            <span class="ribbon-item">AI Learning</span>
+            <span class="ribbon-item">AI Workflow</span>
+            <span class="ribbon-item">AI Monetization</span>
+            <span class="ribbon-item">Content Output</span>
+            <span class="ribbon-item">Landing Pages</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container">
+          <div class="section-head" data-reveal>
+            <div>
+              <p class="eyebrow">Quick Access</p>
+              <h2 class="section-title">从这里进入主要内容模块</h2>
+            </div>
+            <p class="section-intro">保留主站作为内容控制台，访客不用反复返回首页也能完成浏览。</p>
+          </div>
+          <div class="quick-links">
+            <a class="quick-link" href="./resume.html" data-reveal>
+              <h3>个人简历</h3>
+              <small>快速了解我的定位、状态和当前阶段的真实优势。</small>
+            </a>
+            <a class="quick-link" href="./experience.html" data-reveal>
+              <h3>个人经历</h3>
+              <small>查看我从学习 AI 到输出 AI，再到探索落地的路径变化。</small>
+            </a>
+            <a class="quick-link" href="./skills.html" data-reveal>
+              <h3>职业技能</h3>
+              <small>理解我目前最核心的能力结构和方法优势。</small>
+            </a>
+            <a class="quick-link" href="./projects.html" data-reveal>
+              <h3>成果展示</h3>
+              <small>浏览内容成果、方法专题和后续案例占位。</small>
+            </a>
+            <a class="quick-link" href="./contact.html" data-reveal>
+              <h3>联系方式</h3>
+              <small>如果你想合作或交流，这里是最直接的入口。</small>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container content-grid-large">
+          <div class="accent-panel" data-reveal>
+            <p class="eyebrow">About</p>
+            <h2 class="section-title">我现在主要在做什么</h2>
+            <p class="section-intro">
+              我目前主要聚焦 AI 的学习方法、使用方式、效率提升和变现路径。一边持续研究工具和场景，一边通过内容输出整理自己的理解。我希望做的，不只是分享 AI 信息，而是把 AI 真正变成普通人也能上手、也能用起来的能力。
+            </p>
+          </div>
+          <div class="panel" data-reveal>
+            <p class="eyebrow">Status Layer</p>
+            <div class="summary-list">
+              <div class="summary-item">
+                <strong>当前身份</strong>
+                <p class="muted">以 AI 内容、自媒体表达和 AI 落地方向探索为主。</p>
+              </div>
+              <div class="summary-item">
+                <strong>输出方式</strong>
+                <p class="muted">持续整理学习路线、提效方法和变现思路，形成更稳定的内容结构。</p>
+              </div>
+              <div class="summary-item">
+                <strong>下一阶段</strong>
+                <p class="muted">逐步补齐真实案例、页面作品、知识库问答与可展示成果。</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container">
+          <div class="section-head" data-reveal>
+            <div>
+              <p class="eyebrow">Current Signals</p>
+              <h2 class="section-title">从学习 AI 到探索 AI 落地</h2>
+            </div>
+          </div>
+          <div class="highlight-grid">
+            <article class="highlight-card" data-reveal>
+              <h3>学习 AI</h3>
+              <p>建立基础认知，理解工具、模型、提示词和常见场景。</p>
+            </article>
+            <article class="highlight-card" data-reveal>
+              <h3>使用 AI</h3>
+              <p>把 AI 用进内容、整理、表达和提效流程，而不是停留在单次体验。</p>
+            </article>
+            <article class="highlight-card" data-reveal>
+              <h3>输出 AI</h3>
+              <p>围绕学习、提效、变现和落地持续分享内容，让方法更清晰。</p>
+            </article>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-shell">
+        <div>
+          <strong>浅风Vex</strong>
+          <p class="footer-note">持续研究 AI，持续输出方法，持续探索落地。</p>
+        </div>
+        <div class="footer-links">
+          <a href="./resume.html">简历</a>
+          <a href="./experience.html">经历</a>
+          <a href="./skills.html">技能</a>
+          <a href="./projects.html">成果</a>
+          <a href="./contact.html">联系</a>
+          <span data-footer-year></span>
+        </div>
+      </div>
+    </footer>
+
+    <script src="./assets/js/site.js"></script>
+    <script src="./assets/js/main-visual.js"></script>
+  </body>
+</html>

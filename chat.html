@@ -1,0 +1,210 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AI Chat | 浅风Vex</title>
+    <meta
+      name="description"
+      content="浅风Vex 的 AI Chat 页面，第一阶段仅提供静态聊天界面结构，预留后续 API 和知识库接入。"
+    />
+    <link rel="stylesheet" href="./assets/css/base.css" />
+    <link rel="stylesheet" href="./assets/css/pages.css" />
+    <link rel="stylesheet" href="./assets/css/chat.css" />
+  </head>
+  <body data-page="chat" class="page page-chat page-content-site">
+    <header class="site-header">
+      <div class="container nav-shell">
+        <a class="brand" href="./index.html">
+          <span class="brand-mark"></span>
+          <span>浅风Vex</span>
+        </a>
+        <button
+          class="menu-toggle"
+          type="button"
+          aria-expanded="false"
+          aria-controls="site-menu"
+          data-menu-toggle
+        >
+          菜单
+        </button>
+        <nav class="site-menu" id="site-menu" data-site-menu>
+          <a class="nav-link" data-nav="home" href="./index.html">首页</a>
+          <a class="nav-link" data-nav="main" href="./main.html">主站</a>
+          <a class="nav-link" data-nav="resume" href="./resume.html">简历</a>
+          <a class="nav-link" data-nav="experience" href="./experience.html">经历</a>
+          <a class="nav-link" data-nav="skills" href="./skills.html">技能</a>
+          <a class="nav-link" data-nav="projects" href="./projects.html">成果</a>
+          <a class="nav-link" data-nav="interactive" href="./interactive.html">实验室</a>
+          <a class="nav-link" data-nav="chat" href="./chat.html">AI Chat</a>
+        </nav>
+        <a class="button primary nav-button" href="./contact.html">联系我</a>
+      </div>
+    </header>
+
+    <main class="page-main">
+      <section class="section">
+        <div class="container chat-shell">
+          <aside class="chat-sidebar">
+            <div class="panel" data-reveal>
+              <p class="eyebrow">AI Chat</p>
+              <h2 class="section-title">和浅风Vex的 AI 分身聊聊</h2>
+              <p class="section-intro">
+                当前先做完整 UI 演示，后续再接 API 和知识库。现在这页重点确认产品结构、对话体验、状态提示和示例问题入口。
+              </p>
+              <div class="status-list" style="margin-top: 20px">
+                <span class="status-pill">AI Online</span>
+                <span class="status-pill" data-chat-side-mode>Local Proxy Ready</span>
+              </div>
+            </div>
+            <div class="panel" data-reveal>
+              <p class="eyebrow">示例问题</p>
+              <div class="prompt-list">
+                <button class="prompt-button" type="button" data-prompt="我这种新手该怎么学 AI？">
+                  我这种新手该怎么学 AI？
+                </button>
+                <button class="prompt-button" type="button" data-prompt="AI 现在有哪些可落地的变现方式？">
+                  AI 现在有哪些可落地的变现方式？
+                </button>
+                <button class="prompt-button" type="button" data-prompt="你现在能接什么合作？">
+                  你现在能接什么合作？
+                </button>
+                <button class="prompt-button" type="button" data-prompt="你的网站主要想展示什么？">
+                  你的网站主要想展示什么？
+                </button>
+              </div>
+            </div>
+            <div class="panel" data-reveal>
+              <p class="eyebrow">知识来源</p>
+              <div class="tag-list">
+                <span class="tag">个人简介</span>
+                <span class="tag">个人经历</span>
+                <span class="tag">技能结构</span>
+                <span class="tag">成果方向</span>
+                <span class="tag">合作方式</span>
+              </div>
+            </div>
+            <div class="panel" data-reveal>
+              <p class="eyebrow">后续预留</p>
+              <ul class="bullet-list">
+                <li>API 请求入口</li>
+                <li>知识库检索入口</li>
+                <li>系统提示词配置</li>
+                <li>多轮上下文管理</li>
+              </ul>
+            </div>
+          </aside>
+
+          <section class="chat-main chat-panel" data-reveal>
+            <div class="chat-header">
+              <div class="chat-header-copy">
+                <p class="eyebrow">Conversation</p>
+                <h2 class="section-title">AI 对话界面预览</h2>
+              </div>
+              <div class="chat-header-status">
+                <span class="chat-state is-online" data-chat-state>AI Online</span>
+                <span class="chat-sync-badge" data-chat-mode-badge>本地代理联调</span>
+              </div>
+            </div>
+            <div class="chat-welcome">
+              <div>
+                <p class="eyebrow">Welcome</p>
+                <h3>你可以直接问我关于 AI 学习、提效、变现和合作的问题</h3>
+                <p class="muted">
+                  当前页面先模拟产品层的聊天体验。后续接入 API 和知识库后，这里会返回更完整的真实问答内容。
+                </p>
+              </div>
+              <div class="chat-suggestions">
+                <button class="prompt-chip" type="button" data-prompt="请介绍一下你自己">请介绍一下你自己</button>
+                <button class="prompt-chip" type="button" data-prompt="你最适合什么类型的合作？">你最适合什么类型的合作？</button>
+                <button class="prompt-chip" type="button" data-prompt="AI 新手第一步该怎么开始？">AI 新手第一步该怎么开始？</button>
+              </div>
+            </div>
+            <div class="chat-body" data-chat-body>
+              <article class="message message-ai">
+                <span class="message-meta">AI 分身</span>
+                <p>你好，我是浅风Vex 的 AI 分身。你可以通过预设问题快速了解他的内容方向、技能结构和合作方式。</p>
+              </article>
+              <article class="message message-user">
+                <span class="message-meta">你</span>
+                <p>你现在主要在做什么？</p>
+              </article>
+              <article class="message message-ai">
+                <span class="message-meta">AI 分身</span>
+                <p>他现在主要聚焦 AI 学习、AI 提效、AI 变现和内容输出，也在持续探索 AI 页面和互动表达的落地方式。</p>
+              </article>
+            </div>
+            <div class="chat-sources" data-chat-sources-panel>
+              <div class="chat-sources-head">
+                <p class="eyebrow">Knowledge Sources</p>
+                <span class="chat-sources-state" data-chat-sources-state>Waiting For Retrieval</span>
+              </div>
+              <div class="chat-sources-list" data-chat-sources-list>
+                <article class="source-card source-card-placeholder">
+                  <strong>知识来源占位区</strong>
+                  <p class="muted">
+                    后续接入真实知识库检索后，这里会展示命中的资料标题、摘要、来源和相关度。
+                  </p>
+                </article>
+              </div>
+            </div>
+            <div class="chat-composer">
+              <div class="composer-toolbar">
+                <span class="composer-label">输入你的问题</span>
+                <span class="composer-status" data-chat-toolbar-status>Ready</span>
+              </div>
+              <textarea
+                class="chat-input"
+                placeholder="输入你的问题。当前页面仅展示界面结构，暂未接入 API。"
+                data-chat-input
+              ></textarea>
+              <div class="chat-actions">
+                <p class="chat-note" data-chat-note>
+                  当前页面会优先请求本地代理接口。若本地代理未启动，会自动回退到前端占位响应。
+                </p>
+                <button class="button primary" type="button" data-chat-send>发送</button>
+              </div>
+            </div>
+          </section>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container card-grid">
+          <article class="info-card" data-reveal>
+            <h3>它现在能展示什么</h3>
+            <p class="muted">当前主要用于确认聊天区、输入区、预设问题区和消息样式是否合理。</p>
+          </article>
+          <article class="info-card" data-reveal>
+            <h3>后续最重要的接入点</h3>
+            <p class="muted">API 请求、知识库检索、提示词策略和消息上下文管理会是下一阶段重点。</p>
+          </article>
+          <article class="info-card" data-reveal>
+            <h3>页面定位</h3>
+            <p class="muted">它不是文章页，而是后续 AI 分身与知识库问答的产品入口。</p>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-shell">
+        <div>
+          <strong>浅风Vex</strong>
+          <p class="footer-note">持续研究 AI，持续输出方法，持续探索落地。</p>
+        </div>
+        <div class="footer-links">
+          <a href="./main.html">主站</a>
+          <a href="./projects.html">成果</a>
+          <a href="./interactive.html">实验室</a>
+          <a href="./contact.html">联系</a>
+          <span data-footer-year></span>
+        </div>
+      </div>
+    </footer>
+
+    <script src="./assets/js/site.js"></script>
+    <script src="./assets/js/content-visual.js"></script>
+    <script src="./assets/js/chat.js"></script>
+  </body>
+</html>
